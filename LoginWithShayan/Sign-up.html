@@ -1,0 +1,404 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log-in</title>
+   
+</head>
+<body>
+
+<nav class="header" >
+   <div>Home</div>
+    <div>About</div>
+     <div>Featutes</div>
+      <div>Contact Us</div>
+       <div>Services</div>
+
+</nav>
+
+
+<div class="container" >
+<form action="" id="login-form" >
+<label for="username"></label>
+<input class="inp1" id="inp1" type="text" placeholder= "Username" max="11"  required >
+<br>
+<label for="inp2"></label>
+<input class="inp2" id="inp2" type="password" placeholder="Password" required >
+<br>
+<div class="btn1" >
+<button  id="btn1" type="submit" >sign up</button>
+<br>
+<br>
+<hr>
+</div>
+</form>
+
+<div class="btn2" >
+ <button id="btn2" >Already have an account</button>
+
+</div>
+
+</div>
+
+
+
+
+<script>
+ let button = document.getElementById("btn2")
+button.addEventListener("click", function(){
+window.location.href = "index.html"
+
+})
+
+
+let button1 = document.getElementById("btn1")
+button.addEventListener("submit", function(event){
+event.preventDefault()
+
+let user = document.getElementById("inp1").value
+let password = document.getElementById("inp2").value
+
+
+if(localStorage.getItem(user)){
+alert("This username No Is Alredy Exist")
+return
+}
+
+localStorage.setItem(user, password)
+
+alert("Login Successfully")
+
+window.location.href = "Sign-up.html"
+
+
+
+
+})
+
+
+</script>
+
+
+
+
+
+</body>
+</html> 
+
+
+
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign-up</title>
+</head>
+<body>
+  <nav class="header">
+    <div>Home</div>
+    <div>About</div>
+    <div>Features</div>
+    <div>Contact Us</div>
+    <div>Services</div>
+  </nav>
+  <div class="container">
+    <form id="login-form">
+      <label for="username"></label>
+      <input class="inp1" id="inp1" type="text" placeholder="Username" required>
+      <br>
+      <label for="inp2"></label>
+      <input class="inp2" id="inp2" type="password" placeholder="Password" required>
+      <br>
+      <div class="btn1">
+        <button id="btn1" type="submit">Sign up</button>
+        <br>
+        <br>
+        <hr>
+      </div>
+    </form>
+    <div class="btn2">
+      <button id="btn2">Already have an account</button>
+    </div>
+  </div>
+  <script>
+    let button1 = document.getElementById("btn1");
+    let button2 = document.getElementById("btn2");
+
+    button2.addEventListener("click", function(){
+      window.location.href = "index.html";
+    });
+
+    button1.addEventListener("click", function(event){
+      event.preventDefault();
+      let user = document.getElementById("inp1").value;
+      let password = document.getElementById("inp2").value;
+
+      let users = JSON.parse(localStorage.getItem("users")) || [];
+      if(users.find(u => u.user === user)){
+        alert("This username already exists");
+        return;
+      }
+      users.push({ user, password });
+      localStorage.setItem("users", JSON.stringify(users));
+      alert("Signup successful");
+      window.location.href = "Sign-up.html";
+    });
+  </script>
+</body>
+</html> 
+
+
+
+ <input class="inp1" id="inp1" type="email" placeholder="Mobile number or email address" required >
+<input class="inp2" id="inp2" type="password" placeholder="Password" required >
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<hr>  -->
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign-up</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>  
+<div class="web-name" >
+<h1>Shayan.io</h1>
+</div>
+
+<div class="hea-der" >
+<h1>Create a new account</h1>
+</div>
+
+<div class="hea-der1" >
+  <p>It's quick and easy.</p>
+</div>
+
+</nav>
+
+
+
+<form class="container2" id="Signup-form" >
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<hr>
+
+<input type="text" id="firstName" class="firstName" placeholder="First name" required>
+<input type="text" id="lastName" class="lastName" placeholder="Surname" required>
+
+<div class="dob" >
+<p>Date of birth?</p>
+</div>
+
+<input type="number" id="day" class="day" required>
+<input type="month"  id="month" class="month" required>
+<input type="number" id="year" class="year" min="1990" required>
+
+
+<div class="gender" > 
+  <p>Gender?</p>
+</div>
+
+<label class="gender-option"  >
+  <span>Female</span>
+  <input type="radio" name="gender" value="female" required>
+</label>
+
+<label class="gender-option"  >
+  <span>Male</span>
+  <input type="radio" name="gender" value="male" required>
+</label>
+
+<label class="gender-option"  >
+  <span>Custom</span>
+  <input type="radio" name="gender" value="custom" required>
+</label>
+
+<input type="text" id="email" class="email" placeholder="Mobile number or email address" required>
+<input type="password"  id="password" class="password" placeholder="New password" required>
+
+<div class="imp" >
+  <p>People who use our service may have uploaded your contact information to Facebook. </p>
+</div>
+<div class="imp1" >
+  <p>Learn more.</p>
+</div>
+
+<div class="imp2" >
+<p>By clicking Sign Up, you agree to our  </p>
+</div>
+<div class="imp3" >
+<p>Terms, Privacy Policy and Cookies Policy.</p>
+</div>
+<div class="imp4" >
+<p>You may receive SMS notifications from us and can opt out at any time.</p>
+</div>
+
+<div class="btn" >
+<button id="btn" >Sign Up</button>
+</div>
+
+<div class="new-tab" >
+<a href="./index.html">Already have an account?</a>
+</div>
+
+</form>
+
+<script>
+
+
+let button = document.getElementById("btn");
+button.addEventListener("click", function(event){
+event.preventDefault();
+
+let inputs = document.querySelectorAll("input");
+let empty = false;
+
+inputs.forEach(inp => {
+if (inp.value.trim() === "") {
+  
+empty = true;
+}
+});
+
+if (empty) {
+alert("Please Enter Information!");
+}
+
+
+
+let email = document.getElementById("email");
+let password = document.getElementById("password");
+let firstName = document.getElementById("firstName");
+let lastName = document.getElementById("lastName") 
+let day = document.getElementById("day");
+let month = document.getElementById("month");
+let year = document.getElementById("year");
+
+
+let users = JSON.parse(localStorage.getItem("users")) || [] ;
+
+let userData = {
+email: email.value,
+password: password.value,
+day:day.value,
+month: month.value,
+year: year.value,
+firstName:firstName.value,
+lastName: lastName.value,
+
+}
+
+let found = users.find(element => element.email === email.value);
+found = false;
+if(found){
+  alert("This Email Is Already Exist!");
+  return; 
+}
+
+users.push(userData);
+localStorage.setItem("users", JSON.stringify(users));
+
+email.value = "";
+password.value = "";
+day.value = "";
+month.value = "";
+year.value = "";
+firstName.value = "";
+lastName.value = "";
+
+
+
+
+
+})
+
+let today = new Date();
+
+let day1 = document.getElementById("day").value = today.getDate();
+let month1 = document.getElementById("month").value = today.getMonth() ;
+let year1 = document.getElementById("year").value = today.getFullYear();
+
+
+
+</script>
+
+
+
+
+
+</body>
+</html>  
+
+
+
+<!-- 
+// let button1 = document.getElementById("btn")
+// button1.addEventListener("click", function(){
+//   window.location.href = "index.html"
+// })
+
+// let email = document.getElementById("email");
+// let password = document.getElementById("password");
+// let button = document.getElementById("btn1")
+
+// button.addEventListener("click", function(){
+
+// if(!email.value || !password.value ){
+// alert("Plaese Enter This Field")
+// return
+// }
+
+// let users = JSON.parse(localStorage.getItem("users")) || []
+
+// let userData = {
+// email: email.value,
+// password: password.value
+// }
+
+// if(users.find(element => element.email === email.value)){
+//   alert("This Email Is Already Exist")
+//   return;
+// };
+
+// users.push(userData);
+// localStorage.setItem("users", JSON.stringify(users))
+
+
+
+// }) -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

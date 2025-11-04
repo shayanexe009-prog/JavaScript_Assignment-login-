@@ -1,0 +1,280 @@
+.header{
+    height: 50px;
+    width: 60%;
+box-shadow: 0 6px 12px green;  
+    display: flex;
+    gap: 10%;
+    margin-top: 2%;
+    margin-left: 40%;
+    color: green;
+    font-size: 130%;
+    cursor: pointer;
+}
+
+.container{
+box-shadow: 0 6px 12px green;
+background-color:white;
+height: 400px;
+width: 500px;
+margin-top: 8%;
+margin-left: 32%;
+border-radius: 10px;
+}
+
+.inp1{
+height:50px ;
+width:450px ;    
+margin-left: 4%;
+margin-top: 5%;
+border-radius: 5px;
+font-size: large
+}
+
+.inp2{
+height:50px ;
+width:450px ;
+margin-left: 4%;
+margin-top: 5%;
+border-radius: 5px; 
+font-size: large
+}
+
+html,body{
+background-color:whitesmoke;
+
+}
+
+ .btn1{
+    margin-top: 5%;
+    text-align: center;
+
+}
+
+.btn1 button{
+    height: 50px;
+    width: 455px;
+    border-radius: 5px; 
+    color: white;
+   background-color: green;
+   font-size: large;
+   cursor: pointer;
+   font-weight: bold;
+   
+}
+
+.btn2{
+    margin-top: 6%;
+    text-align: center;
+}
+
+.btn2 button{
+height: 55px;
+width: 190px;
+border-radius: 5px;
+color: white;
+background-color: green;
+font-size: large;
+cursor: pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.web-name{
+text-align: center;
+margin-top: 4%;
+font-size: xx-large;
+color: green;
+
+}
+
+
+.hea-der1{
+    text-align: center;
+    color: green;
+    font-size: large;
+    font-style: italic;
+    margin-top: -1%;
+}
+
+
+.container2{
+box-shadow: 0 6px 12px green;
+background-color:white;
+height: 750px;
+width: 550px;
+margin-top: -9%;
+margin-left: 30%;
+border-radius: 10px;
+}
+
+.hea-der{
+    text-align: center;
+    margin-top: 4%;
+    font-style: italic;
+    color: green;
+font-weight: bold;    
+
+}
+
+.firstName{
+    height: 40px;
+    width: 230px;
+    border-radius: 6px;
+margin-left: 5%;
+font-size: medium;
+margin-top: 2%;
+}
+
+.lastName{
+  height: 40px;
+  width: 230px;
+  border-radius: 6px;
+  font-size: medium;
+  margin-left: 2%;
+}
+
+.dob{
+    margin-left: 5%;
+}
+
+.day{
+  height: 40px;
+  width: 147px;
+  border-radius: 6px;
+  font-size: medium;
+  margin-left: 5%;
+}
+
+.month{
+  height: 40px;
+  width: 147px;
+  border-radius: 6px;
+  font-size: medium;
+  margin-left: 2%;
+}
+
+.year{
+  height: 40px;
+  width: 147px;
+  border-radius: 6px;
+  font-size: medium;
+margin-left: 2%;
+
+}
+
+.gender{
+  margin-left: 5%;  
+}
+
+.gender-option {
+  border: 1px solid #000000;
+  border-radius: 6px;
+  height: 45px;
+  width: 121px;
+  font-size: medium;
+  margin-left: 5%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 10px; 
+  cursor: pointer;
+}
+
+.email{
+height: 40px;
+width: 485px;
+border-radius: 6px;
+margin-left: 5%;
+margin-top: 3%;
+font-size: medium;
+}
+
+.password{
+height: 40px;
+width: 485px;
+border-radius: 6px;
+margin-left: 5%;
+margin-top: 3%;
+font-size: medium;
+}
+
+.imp{
+    margin-left: 5%;
+
+}
+
+.imp1{
+    margin-left: 18%;
+    margin-top: -6%;
+    color: green;
+    cursor: pointer;
+}
+
+.imp2{
+margin-left: 5%;
+
+}
+
+.imp3{
+    color: green;
+    margin-left: 50%;
+    margin-top: -6%;
+}
+
+.imp4{
+    margin-left: 5%;
+    margin-top: -2%;
+}
+
+.btn{
+text-align: center;
+margin-top: 5%;
+}
+
+.btn button {
+    height:40px ;
+    width:180px ;
+    border-radius: 6px;
+    color: white;
+    background-color: green;
+    font-size: medium;
+    cursor: pointer;
+}
+
+.new-tab{
+text-align: center;
+margin-top: 5%;
+font-size: larger;
+
+}
+
+.new-tab a{
+    text-decoration: none;
+    color: green;
+}
+
+
+
+
+
+
+
+
+
+
+

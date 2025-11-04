@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Log-in</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="header" >
+   <div>Home</div>
+    <div>About</div>
+     <div>Featutes</div>
+      <div>Contact Us</div>
+       <div>Services</div>
+
+</nav>
+
+
+<div class="container" >
+<form action="" id="login-form" >
+<label for="username"></label>
+<input class="inp1" id="inp1" type="text" placeholder= "Email address or phone number" max="11"  required >
+<br>
+<label for="inp2"></label>
+<input class="inp2" id="inp2" type="password" placeholder="Password" required >
+<br>
+<div class="btn1" >
+<button  id="btn1" type="submit" >Log in</button>
+<br>
+<br>
+<hr>
+</div>
+</form>
+
+<div class="btn2" >
+ <button id="btn2" >Create new account</button>
+
+</div>
+
+</div>
+
+<script>
+  let button2 = document.getElementById("btn2");
+button2.addEventListener("click", function(){
+
+    window.location.href = "Sign-up.html";
+
+});
+
+let login = document.getElementById("login-form");
+login.addEventListener("submit", function(event){
+event.preventDefault();
+
+let email = document.getElementById("inp1").value;
+let password = document.getElementById("inp2").value;
+
+var users = JSON.parse(localStorage.getItem("users")) || [];
+ 
+let userFind = users.find(element => element.email === email && element.password === password);
+    
+if(userFind){
+    alert("login Successfully");
+    window.location.href = "Welcome.html";
+
+
+
+}else{
+alert("Incorrect Information! ");
+
+
+};
+
+
+});
+
+</script>
+
+
+
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- <input class="inp1" id="inp1" type="email" placeholder="Mobile number or email address" required >
+<input class="inp2" id="inp2" type="password" placeholder="Password" required >
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<hr> -->
